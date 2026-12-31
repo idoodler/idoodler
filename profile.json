@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:59:19Z",
+ "generated_at": "2026-12-31T18:48:04Z",
  "user": {
   "login": "idoodler",
   "name": "David Gölzhäuser",
@@ -42,7 +42,7 @@
  ],
  "stars": 90,
  "contributions": {
-  "total": 1167,
+  "total": 1170,
   "days": [
    {
     "date": "2025-12-28",
@@ -1887,34 +1887,34 @@
    {
     "date": "2026-12-31",
     "level": 1,
-    "count": 6
+    "count": 9
    }
   ]
  },
  "languages": [
   {
    "name": "Kotlin",
-   "share": 0.269,
+   "share": 0.267,
    "color": "#a97bff"
   },
   {
    "name": "QML",
-   "share": 0.177,
+   "share": 0.176,
    "color": "#44a51c"
   },
   {
    "name": "Python",
-   "share": 0.146,
+   "share": 0.151,
    "color": "#3572a5"
   },
   {
    "name": "JavaScript",
-   "share": 0.106,
+   "share": 0.105,
    "color": "#f1e05a"
   },
   {
    "name": "TypeScript",
-   "share": 0.104,
+   "share": 0.103,
    "color": "#3178c6"
   },
   {
@@ -1924,7 +1924,7 @@
   },
   {
    "name": "Swift",
-   "share": 0.077,
+   "share": 0.076,
    "color": "#f05138"
   },
   {
@@ -1939,6 +1939,39 @@
   }
  ],
  "projects": [
+  {
+   "name": "robo-garage",
+   "full_name": "idoodler/robo-garage",
+   "owner": "idoodler",
+   "url": "https://github.com/idoodler/robo-garage",
+   "homepage": null,
+   "description": null,
+   "language": "Python",
+   "color": "#3572a5",
+   "languages": [
+    {
+     "name": "Python",
+     "share": 0.609,
+     "color": "#3572a5"
+    },
+    {
+     "name": "HTML",
+     "share": 0.304,
+     "color": "#e34c26"
+    },
+    {
+     "name": "OpenSCAD",
+     "share": 0.082,
+     "color": "#8b949e"
+    }
+   ],
+   "topics": [],
+   "stars": 0,
+   "forks": 0,
+   "archived": false,
+   "created_at": "2026-11-01T13:23:35Z",
+   "pushed_at": "2026-12-31T15:06:00Z"
+  },
   {
    "name": "LabImporter",
    "full_name": "idoodler/LabImporter",
@@ -1971,39 +2004,6 @@
    "archived": false,
    "created_at": "2026-05-27T06:54:20Z",
    "pushed_at": "2026-12-18T12:34:48Z"
-  },
-  {
-   "name": "robo-garage",
-   "full_name": "idoodler/robo-garage",
-   "owner": "idoodler",
-   "url": "https://github.com/idoodler/robo-garage",
-   "homepage": null,
-   "description": null,
-   "language": "Python",
-   "color": "#3572a5",
-   "languages": [
-    {
-     "name": "Python",
-     "share": 0.602,
-     "color": "#3572a5"
-    },
-    {
-     "name": "HTML",
-     "share": 0.311,
-     "color": "#e34c26"
-    },
-    {
-     "name": "OpenSCAD",
-     "share": 0.083,
-     "color": "#8b949e"
-    }
-   ],
-   "topics": [],
-   "stars": 0,
-   "forks": 0,
-   "archived": false,
-   "created_at": "2026-11-01T13:23:35Z",
-   "pushed_at": "2026-12-03T21:47:54Z"
   },
   {
    "name": "nightscout-plasmoid",
